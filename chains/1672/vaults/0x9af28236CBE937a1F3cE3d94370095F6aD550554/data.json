@@ -1,0 +1,10 @@
+{
+  "chainId": 1672,
+  "name": "Re7 USDC RWA",
+  "tokenAddress": "0xC879C018dB60520F4355C26eD1a6D572cdAC1815",
+  "performanceFeePercentage": "100000000000000000",
+  "vaultAddress": "0x9af28236CBE937a1F3cE3d94370095F6aD550554",
+  "curatorAddress": "0xa58f41ddFD3E8e601349DbF5ac0213F614150f0f",
+  "enabled": true,
+  "version": 2
+}
