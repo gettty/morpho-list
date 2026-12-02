@@ -5743,6 +5743,16 @@
         },
         {
           "chainId": 1672,
+          "name": "Re7 USDC RWA",
+          "tokenAddress": "0xC879C018dB60520F4355C26eD1a6D572cdAC1815",
+          "performanceFeePercentage": "100000000000000000",
+          "vaultAddress": "0x9af28236CBE937a1F3cE3d94370095F6aD550554",
+          "curatorAddress": "0xa58f41ddFD3E8e601349DbF5ac0213F614150f0f",
+          "enabled": true,
+          "version": 2
+        },
+        {
+          "chainId": 1672,
           "name": "Vishwa USDC Vault",
           "tokenAddress": "0xC879C018dB60520F4355C26eD1a6D572cdAC1815",
           "performanceFeePercentage": "100000000000000000",
@@ -5872,6 +5882,17 @@
           "irmAddress": "0xd5e02889c13230458506cc842347c4e62f8cdf3a",
           "lltvPercent": "915000000000000000",
           "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1672,
+          "marketId": "0xc87c10a1d45bbbd8cf9e2cea9812c468371a28d91083d68a4860d1f59e7e7e56",
+          "collateralTokenAddress": "0x6ce4bc043398ac40392d1e063328048072b2075d",
+          "loanTokenAddress": "0xc879c018db60520f4355c26ed1a6d572cdac1815",
+          "oracleAddress": "0x2bb3ee220876dc393c0b7839d309491a994399e3",
+          "irmAddress": "0xd5e02889c13230458506cc842347c4e62f8cdf3a",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
           "enabled": true
         },
         {
