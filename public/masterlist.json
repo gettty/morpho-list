@@ -1640,6 +1640,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x00f01e6f516adca8e48311fcbb9e86417ea8b8067d2c584dabb9d10edb220c5d",
+          "collateralTokenAddress": "0x425c0ba61271e6b7a538a4c34a77ed825a81017c",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x7281b7d67725a4fa37819915b2accb6438b7c3cc",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x031c7333014af51e4fd18031d14e4eaada58348cde3f6dc6ea8cca16f7387fb2",
           "collateralTokenAddress": "0x7cf9dec92ca9fd46f8d86e7798b72624bc116c05",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
@@ -1827,6 +1838,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x14a3542032467830835944d1b7c8c989f1560bace13c67d896ee06cc544bc403",
+          "collateralTokenAddress": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0x96a1e3ee77c455ed16697a8a1965d1e52f99884c",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x1590cb22d797e226df92ebc6e0153427e207299916e7e4e53461389ad68272fb",
           "collateralTokenAddress": "0xd3fd63209fa2d55b07a0f6db36c2f43900be3094",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
@@ -1853,6 +1875,17 @@
           "collateralTokenAddress": "0xa98b4a70e17e55045cde4972b95bc2e8cec22a0f",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "oracleAddress": "0x47c1699bcef8944da8b6a687c0fc22dd49b143a3",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x1749e02006bc6bd6a86af52d231511f6911d5e42318e028e51a28dfabc68dd47",
+          "collateralTokenAddress": "0x5a19fa369f2895dcd8d2cee62e4ceae58ef92bbb",
+          "loanTokenAddress": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+          "oracleAddress": "0x968eb911db90bb8ea9e4792b05c94500bc1a62d7",
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "915000000000000000",
           "liquidationPenalty": "1026167265264238070",
@@ -1944,6 +1977,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "915000000000000000",
           "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x2015b0fa3d69301a0f258aa1c8b7da4769992e1bc01a0e63064154420e438a7b",
+          "collateralTokenAddress": "0x99351baed3d8ab544ccb08af96a105910fda71e7",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0xab0c3de42b08dfcd499132c2760e87f7427b8ca1",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
           "enabled": true
         },
         {
@@ -2091,6 +2135,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x2f48b1139f096d8c352eca5b0ec832977af3a565ebfd9b45dc7f1ac1532c28d7",
+          "collateralTokenAddress": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0x8b5ecc3eeb40d6248780b6e11383fbfcab67b18c",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x2f4ea313fb7df23a82c19d95e8b90acc8179bd053e0d9ef745cdf28d6a49499c",
           "collateralTokenAddress": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
           "loanTokenAddress": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
@@ -2098,6 +2153,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x317917c5684baebf016a4ce8b34834312db1eb218b61697a367094d9df91200a",
+          "collateralTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0xd0f556c5b2434ca620f34f8c04a0d2f4fe4cd342",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "770000000000000000",
+          "liquidationPenalty": "1074113856068743286",
           "enabled": true
         },
         {
@@ -2120,6 +2186,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "965000000000000000",
           "liquidationPenalty": "1010611419909044972",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x328aadb887d060f3d03727f6baaee56ed88570a97dc2ab49b2064a9410ccfd06",
+          "collateralTokenAddress": "0xa31b5941f2e74d89bdc66632959fe6a152692920",
+          "loanTokenAddress": "0xcacd6fd266af91b8aed52accc382b4e165586e29",
+          "oracleAddress": "0x9aa3bfb984f520eb18a34030110010509a985b52",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
           "enabled": true
         },
         {
@@ -2465,6 +2542,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x4c958cf6158f5209d40da1eaf68957527b3b8ec08cfeaee3a20366dcd8734103",
+          "collateralTokenAddress": "0x93d246c13d880702ea1fe6c47bd022a1027fc7fb",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x8c0b878379174a69d14fea6c1528c735ba3c8392",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "945000000000000000",
+          "liquidationPenalty": "1016776817488561260",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x4fa31e3f8ba345227d44e1cf48559eea53a90dd5311dc006984c060f2f311d96",
           "collateralTokenAddress": "0xce6170ea245dc8d1f275a710a062b70f125f0110",
           "loanTokenAddress": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
@@ -2586,6 +2674,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x5a2a33f40130ff2211d18847521c695e7899a3132ca059ab7122f3e9a5e7cc26",
+          "collateralTokenAddress": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "loanTokenAddress": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+          "oracleAddress": "0x916659a044df8f7f0b17c6b60b7774bcf15afdd0",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x5c6aaf2dfecf6b2d60ef4ee8192b83c53ade0b35cb8e7f763a83a30db10502d1",
           "collateralTokenAddress": "0x0000000000000000000000000000000000000000",
           "loanTokenAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
@@ -2674,6 +2773,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x62aad0b7cfadc9d66eafe559ecd2a084f74062f396c193973b124db9fee481c4",
+          "collateralTokenAddress": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "loanTokenAddress": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "oracleAddress": "0x46d18c1240dbc050d5e1224663ea22037df3a009",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x64d2f82e674b764d618b630297813cd34bdc42a0fa66f92efa2ac8b1efe4bbd5",
           "collateralTokenAddress": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
           "loanTokenAddress": "0xab5eb14c09d416f0ac63661e57edb7aecdb9befa",
@@ -2692,6 +2802,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x68e17d4d94e498c065911ffcd7a1f4f96906de9f0f2da263fc50bc86839a9cbb",
+          "collateralTokenAddress": "0xbe02e11fca87e089c545b1a22467419828925fd0",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x6e8875cde24ed9ff2b460ac12be0f02b08b43383",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "980000000000000000",
+          "liquidationPenalty": "1006036217303822937",
           "enabled": true
         },
         {
@@ -2905,6 +3026,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x77ab943f0cee8ddc5221a035b23229cf504e5a1459b7c11f73e17234245c1e9c",
+          "collateralTokenAddress": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "loanTokenAddress": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+          "oracleAddress": "0xe087ad7fe989cf63f8383579d160a20ee7e69f9f",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x77e624dd9dd980810c2b804249e88f3598d9c7ec91f16aa5fbf6e3fdf6087f82",
           "collateralTokenAddress": "0x99cd4ec3f88a45940936f469e4bb72a2a701eeb9",
           "loanTokenAddress": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
@@ -2912,6 +3044,28 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x77f2949b8d763ebc6fb103cd6b5f5226497cb564104b0c110194b53c1ba77c7f",
+          "collateralTokenAddress": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "loanTokenAddress": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+          "oracleAddress": "0x0f948cba8231db7898ef36a4212581ad7b1b4580",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x7927e12bce3393ad1e8d4fedd27b2c16a518f3bbf19a04d3b363e6c72a9f0796",
+          "collateralTokenAddress": "0xa3931d71877c0e7a3148cb7eb4463524fec27fbd",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0xa8161a7a70c78c589aeb5f38f94a2ca167a6e226",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "770000000000000000",
+          "liquidationPenalty": "1074113856068743286",
           "enabled": true
         },
         {
@@ -2934,6 +3088,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "770000000000000000",
           "liquidationPenalty": "1074113856068743286",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x7c64f8e743029ccc41ed415e348b2904bdacffc1eb71ec3e206c12a3cef1ca05",
+          "collateralTokenAddress": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "loanTokenAddress": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+          "oracleAddress": "0x9f983115741d0f7f2eae07831415057ad3de34d2",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
           "enabled": true
         },
         {
@@ -3015,6 +3180,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x837ce7bf66ee4d88ff9731c33e5dc48c31a66d263f106a5389d0b9923c4b8fc2",
+          "collateralTokenAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0x370f0a5a243a25cf63e997ba9bfc11b8181d523b",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "770000000000000000",
+          "liquidationPenalty": "1074113856068743286",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x85252bb8485c99bba46fe149c7dd2aad83672640f53c630890673cf1848ba16e",
           "collateralTokenAddress": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
@@ -3044,6 +3220,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x86f37ab4c094c768b48eab7bce8d478daf52a5c1f5be4e3abd0bdd501f02c09e",
+          "collateralTokenAddress": "0xc1ea9419dd1dab4dd54aa13b13a766e4de22ebc3",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0xccfce4bc744584e8745f97927fb5f347876a7cdc",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
           "enabled": true
         },
         {
@@ -3345,6 +3532,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0x9a2e756dc954e22fd45fbc165b3e981743944b23178075f1f88470142bf7d7e4",
+          "collateralTokenAddress": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "loanTokenAddress": "0x00000000efe302beaa2b3e6e1b18d08d69a9012a",
+          "oracleAddress": "0xf1561bc4b3d1ba49053986fb9ee88d4fe22d0cf4",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0x9a8dab6de1059e6dc66c34b358764b70effb289e514e237f3161ffb09eaaf24f",
           "collateralTokenAddress": "0xdc169abe56461a2e0c034da431ac2a3ebf596094",
           "loanTokenAddress": "0xdc035d45d973e3ec169d2276ddab16f1e407384f",
@@ -3352,6 +3550,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "915000000000000000",
           "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0x9b633062d057927fed4e8631409b82573128969d7c611a5d16c9323eed1b4d31",
+          "collateralTokenAddress": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0x89d43308c1db35c22c3d6a2dff87398b852c5995",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
           "enabled": true
         },
         {
@@ -3620,6 +3829,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0xa88715ad5edd5b3f6ef136b4c3b4b0ff1136ea75204a1cdb6f7acc3c51cf568f",
+          "collateralTokenAddress": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x18255ae439a0d5adad4912629dbf875e38f3f789",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0xa921ef34e2fc7a27ccc50ae7e4b154e16c9799d3387076c421423ef52ac4df99",
           "collateralTokenAddress": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
           "loanTokenAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
@@ -3723,6 +3943,17 @@
           "collateralTokenAddress": "0x079c3469143804af5d0d645a878c371dbe8d038e",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
           "oracleAddress": "0x5911530e5f62fff0a73e91ccd797d717e6d49fa9",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0xaf2e077047775d7cac1f270bba9cb4c6286114b5000d4d647a1b577c7e28d41b",
+          "collateralTokenAddress": "0x4c9edd5852cd905f086c759e8383e09bff1e68b3",
+          "loanTokenAddress": "0x6c3ea9036406852006290770bedfcaba0e23a0e8",
+          "oracleAddress": "0x5ac5fe8a8a5e29eb4046d8d7979ee6762beec8d7",
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "915000000000000000",
           "liquidationPenalty": "1026167265264238070",
@@ -3836,6 +4067,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0xb71e16105cf820ad25ace44882e9dd163f17134e965021eb1436f9dcdad87072",
+          "collateralTokenAddress": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+          "loanTokenAddress": "0x0dc4f92879b7670e5f4e4e6e3c801d229129d90d",
+          "oracleAddress": "0x40435c612814935c2df017e2cb263e451374b933",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
           "enabled": true
         },
         {
@@ -4038,6 +4280,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0xc0ed4e0113f9d0c72a0d6e8d43a1662b8f24c90ead3773bc4315ccc199b73018",
+          "collateralTokenAddress": "0x57e114b691db790c35207b2e685d4a43181e6061",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x80ce44841ccd9cc6873e759802240f65648f22d1",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0xc12d1dd6d5009d6fb98f2d558b90ce10039ab65a6f81bac18261b28d4859689c",
           "collateralTokenAddress": "0xcf0c122c6b73ff809c693db761e7baebe62b6a2e",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
@@ -4053,6 +4306,17 @@
           "collateralTokenAddress": "0xcd5fe23c85820f7b72d0926fc9b05b43e359b7ee",
           "loanTokenAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
           "oracleAddress": "0x631bea187ae9d90b76ccf91aa8f5e3ee1cdc0f87",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0xc3b37a18d5b15f8e5b78bcdc014ffb3f22933bde4e5f6a36dedf36db87e68585",
+          "collateralTokenAddress": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+          "loanTokenAddress": "0x8292bb45bf1ee4d140127049757c2e0ff06317ed",
+          "oracleAddress": "0x18803b5c20962244f0a99fc3b7d7e614762385eb",
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
@@ -4522,6 +4786,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0xe5d3939fe34d4d504868f034a8104cb78d8863a2c5a02a060c21686f014976a8",
+          "collateralTokenAddress": "0xe987aa6f6e5444cdaa126f987b08f4de47594112",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x26221b0dec05af9157f45a94dad3d91d802f2f76",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0xe6151adff6709c6cea3276cfc940f54da76bc04199b0ec583d6a1a9d6410f5b0",
           "collateralTokenAddress": "0x0b2b2b2076d95dda7817e785989fe353fe955ef9",
           "loanTokenAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
@@ -4687,6 +4962,17 @@
         },
         {
           "chainId": 1,
+          "marketId": "0xefcd445941835ff675c7fb5a7ef7ef9a0fae020950dec5cd46ffbaea13dde382",
+          "collateralTokenAddress": "0xcbb7c0000ab88b473b1f5afd9ef808440eed33bf",
+          "loanTokenAddress": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+          "oracleAddress": "0xc7cd76010d7d41506fab468a99edae654b94fd0b",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
           "marketId": "0xeffa583f87a425f68b8ba0c62408b2afe5c30dac436c680fbd2ee3836f037e1d",
           "collateralTokenAddress": "0xf6b1117ec07684d3958cad8beb1b302bfd21103f",
           "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
@@ -4694,6 +4980,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "625000000000000000",
           "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0xf02d2e8f427a2b91785b3d09690ef9d3811bf674ba97b00bafc7665004a6dd97",
+          "collateralTokenAddress": "0xd341a146a4fd20ea89898e4d86ae1829bf3a1c23",
+          "loanTokenAddress": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+          "oracleAddress": "0x208c784a15347bf51919c0850ae869ca764b595d",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
           "enabled": true
         },
         {
@@ -4716,6 +5013,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "915000000000000000",
           "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0xf1716d76092335b01e0081a396ee560f6845d4e2e808c48458c4be3444eb6ba9",
+          "collateralTokenAddress": "0x19ebb35279a16207ec4ba82799cc64715065f7f6",
+          "loanTokenAddress": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+          "oracleAddress": "0xb79429cf3ae7bfb1bee0fd5b2f338d8ea49d7d11",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
           "enabled": true
         },
         {
@@ -4760,6 +5068,17 @@
           "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
           "lltvPercent": "945000000000000000",
           "liquidationPenalty": "1016776817488561260",
+          "enabled": true
+        },
+        {
+          "chainId": 1,
+          "marketId": "0xf7cff44cf5333952f0c04a16d3db6f9fabba22c4e947654e3f79c6d6cda763fe",
+          "collateralTokenAddress": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+          "loanTokenAddress": "0x1abaea1f7c830bd89acc67ec4af516284b1bc33c",
+          "oracleAddress": "0x0361a2be7a250077263272a0eb8067c480749645",
+          "irmAddress": "0x870ac11d48b15db9a138cf899d20f13f79ba00bc",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
           "enabled": true
         },
         {
@@ -6653,6 +6972,28 @@
         },
         {
           "chainId": 8453,
+          "marketId": "0x22f61f5cb76190408905b03f82ac00af69900e90f7b6883613fa1b48debd0d44",
+          "collateralTokenAddress": "0x3f5bf3edac59d650d8fdf9657a71f2f904a3a4ee",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0x92e348b161fec3e40982e5aabb67bbfba6890978",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
+          "marketId": "0x2319fa118eb9f7353609796b6f70018a5384d42169503515da52bfa0b194c6ac",
+          "collateralTokenAddress": "0x211cc4dd073734da055fbf44a2b4667d5e5fe5d2",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0xefe4a8e53ff7c65fe07a079b54e26b48d1a51967",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "915000000000000000",
+          "liquidationPenalty": "1026167265264238070",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
           "marketId": "0x23c2ad09b57469016831bc5ff9b13a7ddfc559698b42876d3625298e6dd7ef9d",
           "collateralTokenAddress": "0x0b3e328455c4059eeb9e3f84b5543f74e24e7e1b",
           "loanTokenAddress": "0x4200000000000000000000000000000000000006",
@@ -6796,6 +7137,28 @@
         },
         {
           "chainId": 8453,
+          "marketId": "0x4440abd9eff38ebf76b8f64c074682acef8c89e77555075478a7582883206604",
+          "collateralTokenAddress": "0x9c5c365e764829876243d0b289733b9d2b729685",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0x98c27f1c7772d66bcf837f0b8a435a31e6e85b6d",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "770000000000000000",
+          "liquidationPenalty": "1074113856068743286",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
+          "marketId": "0x44b343b5087c0bd34207cb5c199f12030777bf6b8c0a128438246f1212f37ca5",
+          "collateralTokenAddress": "0xb2000000000000000000008bc8786b856e61707c",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0x4752b27dfc1931eb9a5dfefc7fbc9d0af9020dc7",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
           "marketId": "0x45f3b5688e7ba25071f78d1ce51d1b893faa3c86897b12204cdff3af6b3611f8",
           "collateralTokenAddress": "0x1c2757c1fef1038428b5bef062495ce94bbe92b2",
           "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
@@ -6803,6 +7166,17 @@
           "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
           "lltvPercent": "860000000000000000",
           "liquidationPenalty": "1043841336116910229",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
+          "marketId": "0x48dca3ed245fb30931013a676d3451f7602b11150f92743ad93159628cbbe392",
+          "collateralTokenAddress": "0xe904aea5e1b110c9174728fa2effc8aed19e98ef",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0x6a47f48780eaeb07ee18ca47a9c33c925961bfad",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "770000000000000000",
+          "liquidationPenalty": "1074113856068743286",
           "enabled": true
         },
         {
@@ -7060,6 +7434,17 @@
         },
         {
           "chainId": 8453,
+          "marketId": "0x7d3f751bf7006ac705a32784935410ccd661f1c92a96b67df51107fc4ca56755",
+          "collateralTokenAddress": "0xacfe6019ed1a7dc6f7b508c02d1b04ec88cc21bf",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0x9edd1a1c38561ff33097100e04bfc1f093e092ab",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "625000000000000000",
+          "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
           "marketId": "0x7dc02ff6c536b1d49d7fba770438d79f5bd1f1c78884629b7d1aaee19675782b",
           "collateralTokenAddress": "0x311935cd80b76769bf2ecc9d8ab7635b2139cf82",
           "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
@@ -7243,6 +7628,17 @@
           "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
           "lltvPercent": "625000000000000000",
           "liquidationPenalty": "1126760563380281690",
+          "enabled": true
+        },
+        {
+          "chainId": 8453,
+          "marketId": "0xc1261980c0d69018b1ae4435df2e54dc9b72bc0ac56128ae9d58a4fc182effc9",
+          "collateralTokenAddress": "0xb200000000000000000000451d033a5000cb479e",
+          "loanTokenAddress": "0x833589fcd6edb6e08f4c7c32d4f71b54bda02913",
+          "oracleAddress": "0xc15a17ab89dee096204b5f8bd8de297b8ecfff69",
+          "irmAddress": "0x46415998764c29ab2a25cbea6254146d50d22687",
+          "lltvPercent": "860000000000000000",
+          "liquidationPenalty": "1043841336116910229",
           "enabled": true
         },
         {
